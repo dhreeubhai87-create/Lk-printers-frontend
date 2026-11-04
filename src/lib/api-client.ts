@@ -1,4 +1,12 @@
-export const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+export const API_BASE_URL = import.meta.env.VITE_API_URL || "https://lk-printers-backend-zzox.onrender.com";
+
+export const getBackendImageUrl = (imgPath?: string): string => {
+  if (!imgPath) return "";
+  if (imgPath.startsWith("http://") || imgPath.startsWith("https://") || imgPath.startsWith("data:")) return imgPath;
+  const base = API_BASE_URL.replace(/\/$/, "");
+  const normalized = imgPath.startsWith("/") ? imgPath : `/${imgPath}`;
+  return `${base}${normalized}`;
+};
 
 export type ApiError = Error & {
   status?: number;

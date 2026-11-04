@@ -85,7 +85,7 @@ function ATMPouchCustomizer({ product }: { product: Product }) {
     setQuantity(target.quantity_tiers?.[0]?.qty || 1000);
     setOrderName("");
     setPressline("");
-  }, [product, productOptions]);
+  }, [product.id]);
 
   const isAllOptionsSelected = Boolean(selectedVariantId && Number(quantity) >= 1000);
 

@@ -12,7 +12,7 @@ export const sampleFilesProducts: Product[] = [
     "theme_color": "#1d4ed8",
     "base_price": 500,
     "images": [
-      "/files_mockup.png",
+      "/assets/Print/prf.jpg",
       "/assets/Files/sbs (1).png",
       "/assets/Files/sbs (2).png",
       "/assets/Files/pvc.png"

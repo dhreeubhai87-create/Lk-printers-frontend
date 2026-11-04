@@ -1,6 +1,8 @@
 import React, { useMemo, useState, useEffect } from "react";
 import type { Product } from "@/lib/types";
 
+const DEFAULT_VISITING_CARD_IMAGES = ["/assets/Visiting-cards/SIZE-CHART-ALL-CARD.png"];
+
 function VisitingCardPreviewGallery({
   product,
   filePreview,
@@ -12,7 +14,7 @@ function VisitingCardPreviewGallery({
 }) {
   const images = useMemo(() => {
     if (product.images && product.images.length > 0) return product.images;
-    return ["/assets/Visiting-cards/SIZE-CHART-ALL-CARD.png"];
+    return DEFAULT_VISITING_CARD_IMAGES;
   }, [product.images]);
 
   const [activeImg, setActiveImg] = useState<string>(images[0]);
@@ -21,7 +23,7 @@ function VisitingCardPreviewGallery({
     if (images.length > 0) {
       setActiveImg(images[0]);
     }
-  }, [images]);
+  }, [product.id, filePreview]);
 
   return (
     <div className="flex flex-col items-center w-full max-w-[420px] mx-auto mb-6">

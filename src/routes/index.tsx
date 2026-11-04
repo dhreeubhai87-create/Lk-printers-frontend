@@ -10,7 +10,8 @@ import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { HARDCODED_CATEGORIES } from "@/lib/fallback-data";
-import heroImg from "/assets/hero.jpg";
+
+const heroImg = "/assets/hero.jpg";
 
 export const Route = createFileRoute("/")({
   component: HomePage,
@@ -159,6 +160,10 @@ function HomePage() {
                   <img
                     src={cat.image}
                     alt={cat.name}
+                    loading="lazy"
+                    onError={(e) => {
+                      (e.currentTarget as HTMLImageElement).src = "/favicon.svg";
+                    }}
                     className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />

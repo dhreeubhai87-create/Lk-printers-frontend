@@ -41,7 +41,7 @@ export function DefaultProductCustomizer({ product }: { product: Product }) {
     setFinishingIds([]);
     setExpress(false);
     setNotes("");
-  }, [product]);
+  }, [product.id]);
 
   const breakdown = useMemo(() => {
     return calculatePrice(product, {

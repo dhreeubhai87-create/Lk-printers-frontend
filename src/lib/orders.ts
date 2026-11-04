@@ -40,7 +40,7 @@ export interface Order {
 
 const STORAGE_KEY = "lk-printer-orders";
 
-const API_BASE_URL = "http://localhost:5000"
+const API_BASE_URL = import.meta.env.VITE_API_URL || "https://lk-printers-backend-zzox.onrender.com";
 
 export const getOrders = (): Order[] => {
   if (typeof window === "undefined") return [];

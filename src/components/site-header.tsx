@@ -40,8 +40,12 @@ export function SiteHeader() {
       }
     };
     checkAuth();
-    const interval = setInterval(checkAuth, 1000);
-    return () => clearInterval(interval);
+    window.addEventListener("storage", checkAuth);
+    window.addEventListener("lk-auth-changed", checkAuth);
+    return () => {
+      window.removeEventListener("storage", checkAuth);
+      window.removeEventListener("lk-auth-changed", checkAuth);
+    };
   }, []);
 
   return (
