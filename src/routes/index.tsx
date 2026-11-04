@@ -11,7 +11,15 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { HARDCODED_CATEGORIES } from "@/lib/fallback-data";
 
-const heroImg = "/placeholder.svg";
+const HERO_IMG = "/assets/hero.jpg";
+const FALLBACK_HERO = "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80";
+
+const CUSTOMER_AVATARS = [
+  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&h=120&q=80",
+  "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80",
+  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&h=120&q=80",
+  "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&h=120&q=80",
+];
 
 export const Route = createFileRoute("/")({
   component: HomePage,
@@ -62,16 +70,17 @@ function HomePage() {
 
             <div className="flex items-center gap-6 pt-6 animate-fade-in-up" style={{ animationDelay: "400ms" }}>
               <div className="flex -space-x-3">
-                {[1, 2, 3, 4].map((i) => (
-                  <div key={i} className="w-10 h-10 rounded-full border-2 border-background bg-muted overflow-hidden">
+                {CUSTOMER_AVATARS.map((avatarUrl, i) => (
+                  <div key={i} className="w-10 h-10 rounded-full border-2 border-background bg-muted overflow-hidden shadow-sm">
                     <img
-                      src="/placeholder.svg"
-                      alt={`User ${i}`}
+                      src={avatarUrl}
+                      alt={`Customer ${i + 1}`}
                       className="w-full h-full object-cover"
+                      loading="lazy"
                       onError={(e) => {
                         const target = e.currentTarget as HTMLImageElement;
                         target.onerror = null;
-                        target.src = "/placeholder.svg";
+                        target.src = `https://i.pravatar.cc/100?img=${i + 10}`;
                       }}
                     />
                   </div>
@@ -87,16 +96,20 @@ function HomePage() {
           </div>
 
           <div className="relative animate-slide-in-right" style={{ animationDelay: "200ms" }}>
-            <div className="relative z-10 w-full aspect-[4/3] rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-background group">
+            <div className="relative z-10 w-full aspect-[4/3] rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-background group bg-muted/40">
               <img
-                src={heroImg}
+                src={HERO_IMG}
                 alt="Premium Prints"
+                loading="eager"
                 onError={(e) => {
                   const target = e.currentTarget as HTMLImageElement;
-                  target.onerror = null;
-                  target.src = "/placeholder.svg";
+                  if (target.src !== FALLBACK_HERO) {
+                    target.src = FALLBACK_HERO;
+                  } else {
+                    target.onerror = null;
+                  }
                 }}
-                className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-1000"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
             </div>
@@ -171,7 +184,7 @@ function HomePage() {
               >
                 <div className="absolute inset-0">
                   <img
-                    src={cat.image || "/placeholder.svg"}
+                    src={cat.image}
                     alt={cat.name}
                     loading="lazy"
                     onError={(e) => {
