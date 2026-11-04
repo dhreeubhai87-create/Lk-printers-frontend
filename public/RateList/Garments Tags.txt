@@ -1,0 +1,28 @@
+* Thread
+
+(1) Select Product = Type A - Thick
+Quatty: 2000, 4000, 6000, 8000, 10000
+Rate: 1693.30
+
+(2) Type B - Slim
+Quatty: 2000, 4000, 6000, 8000, 10000
+Rate: 1834.90
+
+
+(3) Type C - PVC
+Quatty: 2000, 4000, 6000, 8000, 10000
+Rate: 1976.50
+
+* Gloss Coated Tags
+
+size: large
+Quatty: 2000, 4000, 6000, 8000, 10000
+Rate: 1930.48
+
+size: medium
+Quatty: 2000, 4000, 6000, 8000, 10000
+Rate: 1647.28
+
+size: small
+Quatty: 2000, 4000, 6000, 8000, 10000
+Rate: 1269.68

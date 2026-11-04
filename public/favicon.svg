@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="fav-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B8EFF"/>
+      <stop offset="100%" stop-color="#006DE6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#fav-grad)"/>
+  <!-- Printer icon inside -->
+  <path d="M22 24V14C22 12.8 22.9 12 24 12H40C41.1 12 42 12.8 42 14V24" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M21 37H16C14.3 37 13 35.7 13 34V27C13 25.3 14.3 24 16 24H48C49.7 24 51 25.3 51 27V34C51 35.7 49.7 37 48 37H43" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="21" y="32" width="22" height="15" rx="2" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round" fill="#FFFFFF" fill-opacity="0.25"/>
+</svg>

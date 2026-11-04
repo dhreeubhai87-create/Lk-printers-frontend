@@ -1,0 +1,82 @@
+Pamphlet - 70 GSM Maplitho Paper  
+Size: Letter Size - 8.5"x11" 
+Printing: Single Side 
+Quantity: 1000, 2000, 3000, 4000, 8000, 12000, 16000
+Rate: 2121.64
+Rate: 3891.64
+Rate: 5661.64
+Rate: 6464.04
+Rate: 12246.04
+Rate: 17886.44
+Rate: 22724.44
+
+--------------------------------------------------------------------------\
+
+Pamphlet - 90 GSM Maplitho Paper  
+Size: Letter Size - 8.5"x11" 
+Printing: Single Side 
+Quantity: 1000, 2000, 3000, 4000, 8000, 12000, 16000
+Rate: 2475.64
+Rate: 4576.04
+Rate: 6676.44
+Rate: 7903.64
+Rate: 15007.24
+Rate: 21922.04
+Rate: 27963.64
+
+Pamphlet - 90 GSM Maplitho Paper  
+Size: Letter Size - 8.5"x11" 
+Printing: Both Side 
+Quantity: 1000, 2000, 3000, 4000, 8000, 12000, 16000
+Rate: 3325.24
+Rate: 6180.84
+Rate: 9036.44
+Rate: 9720.84
+Rate: 19774.44
+Rate: 26665.64
+Rate: 33627.64
+
+--------------------------------------------------------------------------\
+
+Pamphlet - 115 GSM Maplitho Paper  
+Size: Letter Size - 8.5"x11" 
+Printing: Single Side 
+Quantity: 4000 ,  8000, 12000 ,16000
+Rate: 10830.04
+Rate: 19208.04
+Rate: 27420.84
+Rate: 34784.04
+
+Pamphlet - 115 GSM Maplitho Paper  
+Size: Letter Size - 8.5"x11" 
+Printing: Both Side 
+Quantity: 4000 ,  8000, 12000 ,16000
+Rate: 12080.84
+Rate: 21520.84
+Rate: 30677.64
+Rate: 38560.04
+
+--------------------------------------------------------------------------\
+
+Pamphlet - 170 GSM Maplitho Paper  
+Size: Letter Size - 8.5"x11" 
+Printing: Single Side 
+Quantity: 4000 ,  8000, 12000 ,16000
+Rate: 14063.24
+Rate: 25532.84
+Rate: 36813.64
+Rate: 47079.64
+
+
+Pamphlet - 170 GSM Maplitho Paper  
+Size: Letter Size - 8.5"x11" 
+Printing: Both Side 
+Quantity: 4000 ,  8000, 12000 ,16000
+Rate: 15290.44
+Rate: 27845.64
+Rate: 40046.84
+Rate: 50855.64
+
+--------------------------------------------------------------------------\
+
+

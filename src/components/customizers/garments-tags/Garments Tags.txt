@@ -1,0 +1,123 @@
+* Thread
+
+(1) Select Product = Type A - Thick
+Quatty: 2000, 4000, 6000, 8000, 10000
+Rate: 1693.30
+
+(2) Type B - Slim
+Quatty: 2000, 4000, 6000, 8000, 10000
+Rate: 1834.90
+
+
+(3) Type C - PVC
+Quatty: 2000, 4000, 6000, 8000, 10000
+Rate: 1976.50
+
+* Gloss Coated Tags
+
+size: large
+Quatty: 2000, 4000, 6000, 8000, 10000
+Rate: 1930.48
+
+size: medium
+Quatty: 2000, 4000, 6000, 8000, 10000
+Rate: 1647.28
+
+size: small
+Quatty: 2000, 4000, 6000, 8000, 10000
+Rate: 1269.68 
+
+
+matt tag : 
+
+Large
+Qty: 2000, 4000, 6000, 8000, 10000
+Rate: 3527.02
+
+Medium
+Qty: 2000, 4000, 6000, 8000, 10000
+Rate: 2701.02
+
+Small
+Qty: 2000, 4000, 6000, 8000, 10000
+Rate: 2099.22
+
+
+matt + uv tags :
+
+**Single Side Printing + Single Side UV**
+
+* Size: Large
+* Printing: Single Side / both side printig
+* Spot UV: Single Side
+* Qty: 2000 (options: 2000, 4000, 6000, 8000, 10000)
+* Rate: 4305.82
+
+
+**Single Side Printing + Single Side UV**
+
+* Size: Medium
+* Printing: Single Side / both side printig
+* Spot UV: Single Side
+* Qty: 2000 (options: 2000, 4000, 6000, 8000, 10000)
+* Rate: 3314.62
+
+**Single Side Printing + Single Side UV**
+
+* Size: Small
+* Printing: Single Side
+* Spot UV: Single Side
+* Qty: 2000 (options: 2000, 4000, 6000, 8000, 10000)
+* Rate: 2583.02
+
+
+**Both Side Printing + Single Side UV**
+
+* Size: Large
+* Printing: both side printig
+* Spot UV: Single Side
+* Qty: 2000 (options: 2000, 4000, 6000, 8000, 10000)
+Rate 4695.22/-
+
+
+**Both Side Printing + Single Side UV**
+
+* Size: Medium
+* Printing: both side printig
+* Spot UV: Single Side
+* Qty: 2000 (options: 2000, 4000, 6000, 8000, 10000)
+* Rate: 3586.02
+
+
+**Both Side Printing + Single Side UV**
+
+* Size: Small
+* Printing: both side printig
+* Spot UV: Single Side
+* Qty: 2000 (options: 2000, 4000, 6000, 8000, 10000)
+* Rate: 2771.82
+
+**Both Side Printing + both Side UV**
+
+* Size: Large
+* Printing: both side printig
+* Spot UV: both side UV
+* Qty: 2000 (options: 2000, 4000, 6000, 8000, 10000)
+* Rate: 5379.62
+
+**Both Side Printing + both Side UV**
+
+* Size: Medium
+* Printing: both side printig
+* Spot UV: both side UV
+* Qty: 2000 (options: 2000, 4000, 6000, 8000, 10000)
+* Rate: 4069.82
+
+**Both Side Printing + both Side UV**
+
+* Size: Small
+* Printing: both side printig
+* Spot UV: both side UV
+* Qty: 2000 (options: 2000, 4000, 6000, 8000, 10000)
+* Rate: 3114.02
+

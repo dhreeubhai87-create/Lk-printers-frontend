@@ -1,0 +1,59 @@
+**400 GSM** (Quantity: 10 Table / 1000 to 2000)
+
+| Printing Type | Rate (₹) |
+| --- | --- |
+| Single Side Printing + Single Side UV | 1484.44 |
+| Both Side Printing + Single UV | 1531.64 |
+| Both Side Printing + Both Side UV | 1767.64 |
+
+**350 GSM** (Quantity: 10 Table / 1000 to 2000)
+
+| Finish Type | Rate (₹) |
+| --- | --- |
+| Matt Lamination | 1083.24 |
+| Matt + Texture | 1484.44 |
+
+REGULAR VISITING CARDS - **Gloss Lamination** (Quantity: 10 Table / 1000 to 2000)
+
+| Printing Type | Rate (₹) |
+| --- | --- |
+| 1 Side | 528.64 |
+| 1 Side with Black Back Printing | 542.80 |
+| 2 Side | 717.44 |
+
+REGULAR VISITING CARDS - **Gloss UV Coated** (Quantity: 10 Table / 1000 to 2000)
+
+| Printing Type | Rate (₹) |
+| --- | --- |
+| 1 Side | 505.04 |
+| 1 Side with Black Back Printing | 519.20 |
+| 2 Side | 693.84 |
+
+**180 Micron NT Card + Gloss UV Coating** (Quantity: 1000)
+
+| Printing Type | Rate (₹) |
+| --- | --- |
+| Single Side | 741.04 |
+| Both Side | 835.44 |
+
+**180 Micron NT** (Quantity: 1000)
+
+| Printing Type | Rate (₹) |
+| --- | --- |
+| Single Side | 670.24 |
+| Both Side | 764.64 |
+
+**180 Micron NT Card + Drip-Off** (Quantity: 1000)
+
+| Printing Type & Gloss Area | Rate (₹) |
+| --- | --- |
+| Single Side (Gloss Area: Not Required - All Drip-Off Area) | 811.84 |
+| Both Side (Gloss Area: Not Required - All Drip-Off Area) | 906.24 |
+
+REGULAR VISITING CARDS - with Lamination - **Without Coated** (Quantity: 10 Table / 1000 to 2000)
+
+| Printing Type | Rate (₹) |
+| --- | --- |
+| Single Side | 481.44 |
+| Single Side + Black Back Printing | 495.60 |
+| Both Side | 623.04 |

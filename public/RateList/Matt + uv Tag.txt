@@ -1,0 +1,23 @@
+**Single Side Printing + Single Side UV**
+
+* Size: Large
+* Printing: Single Side
+* Spot UV: Single Side
+* Qty: 2000 (options: 2000, 4000, 6000, 8000, 10000)
+* Rate: 4623.24
+
+**Single Side Printing + Single Side UV**
+
+* Size: Medium
+* Printing: Single Side
+* Spot UV: Single Side
+* Qty: 2000 (options: 2000, 4000, 6000, 8000, 10000)
+* Rate: 3584.84
+
+**Single Side Printing + Single Side UV**
+
+* Size: Small
+* Printing: Single Side
+* Spot UV: Single Side
+* Qty: 2000 (options: 2000, 4000, 6000, 8000, 10000)
+* Rate: 2829.64
