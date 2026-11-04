@@ -130,6 +130,7 @@ function AdminDashboard() {
   };
 
   const loadUsers = async () => {
+    if (!localStorage.getItem("lk-admin-token")) return;
     try {
       const data = await apiGetAllUsers();
       setUsers(data);
@@ -167,7 +168,10 @@ function AdminDashboard() {
   };
 
   const loadOrders = async (showToast = false) => {
-    if (!checkAdminAuth()) return;
+    if (!checkAdminAuth()) {
+      setLoading(false);
+      return;
+    }
     setLoading(true);
     setIsRefreshing(true);
     try {

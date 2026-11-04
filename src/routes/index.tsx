@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useMemo } from "react";
 import {
   ArrowRight, Truck, ShieldCheck, Zap, Printer,
   Package, Layers, PenTool, Focus, Palette, Droplets,
@@ -11,15 +11,14 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { HARDCODED_CATEGORIES } from "@/lib/fallback-data";
 
-const heroImg = "/assets/hero.jpg";
+const heroImg = "/placeholder.svg";
 
 export const Route = createFileRoute("/")({
   component: HomePage,
 });
 
 function HomePage() {
-  const [loading, setLoading] = useState(false);
-  const categories = HARDCODED_CATEGORIES;
+  const categories = useMemo(() => HARDCODED_CATEGORIES, []);
 
   return (
     <div className="min-h-dvh bg-background flex flex-col selection:bg-primary/20">
@@ -65,7 +64,16 @@ function HomePage() {
               <div className="flex -space-x-3">
                 {[1, 2, 3, 4].map((i) => (
                   <div key={i} className="w-10 h-10 rounded-full border-2 border-background bg-muted overflow-hidden">
-                    <img src={`https://i.pravatar.cc/100?img=${i + 10}`} alt="User" />
+                    <img
+                      src="/placeholder.svg"
+                      alt={`User ${i}`}
+                      className="w-full h-full object-cover"
+                      onError={(e) => {
+                        const target = e.currentTarget as HTMLImageElement;
+                        target.onerror = null;
+                        target.src = "/placeholder.svg";
+                      }}
+                    />
                   </div>
                 ))}
               </div>
@@ -83,11 +91,16 @@ function HomePage() {
               <img
                 src={heroImg}
                 alt="Premium Prints"
+                onError={(e) => {
+                  const target = e.currentTarget as HTMLImageElement;
+                  target.onerror = null;
+                  target.src = "/placeholder.svg";
+                }}
                 className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-1000"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
             </div>
-            {/* Floating Elements (Flutter-style) */}
+            {/* Floating Elements */}
             <div className="absolute -top-6 -right-6 bg-card p-4 rounded-3xl shadow-xl border animate-bounce-slow z-20">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-2xl bg-green-500/10 flex items-center justify-center">
@@ -152,17 +165,19 @@ function HomePage() {
               <Link
                 key={cat.id}
                 to={cat.coming_soon ? "/" : "/category/$slug"}
-                params={cat.coming_soon ? {} : { slug: cat.slug } as any}
+                params={cat.coming_soon ? {} : ({ slug: cat.slug } as any)}
                 className={`group relative h-[380px] rounded-[2.5rem] overflow-hidden border bg-card shadow-soft hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 animate-fade-in-up ${cat.coming_soon ? 'opacity-70 cursor-not-allowed' : ''}`}
                 style={{ animationDelay: `${index * 100}ms` }}
               >
                 <div className="absolute inset-0">
                   <img
-                    src={cat.image}
+                    src={cat.image || "/placeholder.svg"}
                     alt={cat.name}
                     loading="lazy"
                     onError={(e) => {
-                      (e.currentTarget as HTMLImageElement).src = "/favicon.svg";
+                      const target = e.currentTarget as HTMLImageElement;
+                      target.onerror = null;
+                      target.src = "/placeholder.svg";
                     }}
                     className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700"
                   />
