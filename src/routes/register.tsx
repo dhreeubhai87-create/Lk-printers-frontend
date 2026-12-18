@@ -196,70 +196,73 @@ function RegisterPage() {
     const mappedCity = values.city === "Other" ? values.customCity || "" : values.city;
 
     try {
-      const data = await apiRequest<RegisterResponse>("/api/user/signup", {
-        method: 'POST',
+      const data = await apiRequest<any>("/api/user/signup", {
+        method: "POST",
         headers: {
-          'Content-Type': 'application/json',
+          "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          businessName: values.businessName,
+          name: values.yourName,
           username: values.yourName,
+          businessName: values.businessName,
           email: values.email,
           phoneNumber: values.whatsappNo,
           password: values.password,
           refCode: values.referenceCode || "",
           Country: values.country,
+          country: values.country,
           state: values.state,
           district: mappedDistrict,
           city: mappedCity,
           pinCode: values.pinCode,
           gstTax: values.gstNumber || "",
+          gstNumber: values.gstNumber || "",
           panNumber: values.panNumber ? values.panNumber.toUpperCase() : "",
           fullAddress: values.fullAddress
         })
       });
 
-      if (data.message === "User registered successfully") {
-        // Successful signup
-        setGeneratedId(data.response._id);
+      const userObj = data?.response || data?.user || data?.data || data || {};
+      const registeredId = userObj._id || userObj.id || `LK-${Date.now().toString().slice(-6)}`;
+      setGeneratedId(registeredId);
 
-        const profileData = {
-          id: data.response._id,
-          name: data.response.username,
-          yourName: data.response.username,
-          email: data.response.email,
-          phone: `+91 ${data.response.phoneNumber}`,
-          whatsappNo: data.response.phoneNumber,
-          company: data.response.businessName,
-          businessName: data.response.businessName,
-          state: data.response.state,
-          district: data.response.district,
-          city: data.response.city,
-          pinCode: data.response.pinCode,
-          gstNumber: data.response.gstTax || values.gstNumber || "",
-          gstin: data.response.gstTax || values.gstNumber || "",
-          pan: values.panNumber ? values.panNumber.toUpperCase() : "",
-          panNumber: values.panNumber ? values.panNumber.toUpperCase() : "",
-          address: data.response.fullAddress,
-          fullAddress: data.response.fullAddress,
-          referenceCode: data.response.refCode || ""
-        };
+      const profileData = {
+        id: registeredId,
+        name: userObj.username || userObj.name || values.yourName,
+        yourName: userObj.username || userObj.name || values.yourName,
+        email: userObj.email || values.email,
+        phone: userObj.phoneNumber ? `+91 ${userObj.phoneNumber}` : `+91 ${values.whatsappNo}`,
+        whatsappNo: userObj.phoneNumber || values.whatsappNo,
+        company: userObj.businessName || values.businessName,
+        businessName: userObj.businessName || values.businessName,
+        state: userObj.state || values.state,
+        district: userObj.district || mappedDistrict,
+        city: userObj.city || mappedCity,
+        pinCode: userObj.pinCode || values.pinCode,
+        gstNumber: userObj.gstTax || values.gstNumber || "",
+        gstin: userObj.gstTax || values.gstNumber || "",
+        pan: values.panNumber ? values.panNumber.toUpperCase() : "",
+        panNumber: values.panNumber ? values.panNumber.toUpperCase() : "",
+        address: userObj.fullAddress || values.fullAddress,
+        fullAddress: userObj.fullAddress || values.fullAddress,
+        referenceCode: userObj.refCode || values.referenceCode || ""
+      };
 
-        // Set active session profile & token (logs them in)
-        localStorage.setItem("lk-printer-profile", JSON.stringify(profileData));
-        if (data.token) {
-          localStorage.setItem("lk-auth-token", data.token);
-        }
-
-        setIsLoading(false);
-        setSubmittedValues(values);
-        toast.success(data.message || "Printer Registration Completed Successfully!");
-        window.scrollTo({ top: 0, behavior: "smooth" });
+      // Set active session profile & token (logs them in)
+      localStorage.setItem("lk-printer-profile", JSON.stringify(profileData));
+      if (data?.token) {
+        localStorage.setItem("lk-auth-token", data.token);
       }
-    } catch (error) {
+
+      setIsLoading(false);
+      setSubmittedValues(values);
+      toast.success(data?.message || "Printer Registration Completed Successfully!");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } catch (error: any) {
       console.error("Registration error:", error);
       setIsLoading(false);
-      toast.error(getApiErrorMessage(error, "Unable to connect to server. Please check the backend is running."));
+      const errMsg = getApiErrorMessage(error, "Unable to connect to server. Please check the backend is running.");
+      toast.error(errMsg);
     }
   }
 
@@ -418,7 +421,7 @@ function RegisterPage() {
 
           {/* Form */}
           <Form {...form}>
-            <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
+            <form onSubmit={form.handleSubmit(onSubmit, (errors) => { const first = Object.values(errors)[0]; toast.error((first as any)?.message || "Please check required fields."); })} className="space-y-8">
 
               {/* SECTION: BASIC DETAILS */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

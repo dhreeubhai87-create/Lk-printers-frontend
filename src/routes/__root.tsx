@@ -1,5 +1,6 @@
 import { Outlet, Link, createRootRoute } from "@tanstack/react-router";
 import { ThemeProvider } from "@/components/theme-provider";
+import { Toaster } from "@/components/ui/sonner";
 
 function NotFoundComponent() {
   return (
@@ -32,6 +33,7 @@ function RootComponent() {
   return (
     <ThemeProvider defaultTheme="light" storageKey="lk-printer-theme">
       <Outlet />
+      <Toaster position="top-right" richColors closeButton />
     </ThemeProvider>
   );
 }

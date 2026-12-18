@@ -103,10 +103,9 @@ function HomePage() {
                 loading="eager"
                 onError={(e) => {
                   const target = e.currentTarget as HTMLImageElement;
-                  if (target.src !== FALLBACK_HERO) {
+                  target.onerror = null;
+                  if (!target.src.includes("unsplash.com")) {
                     target.src = FALLBACK_HERO;
-                  } else {
-                    target.onerror = null;
                   }
                 }}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
@@ -184,7 +183,7 @@ function HomePage() {
               >
                 <div className="absolute inset-0">
                   <img
-                    src={cat.image}
+                    src={cat.image || "/placeholder.svg"}
                     alt={cat.name}
                     loading="lazy"
                     onError={(e) => {

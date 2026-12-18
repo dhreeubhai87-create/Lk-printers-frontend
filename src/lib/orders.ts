@@ -1,6 +1,6 @@
 import { format } from "date-fns";
 import { PDFDocument, rgb, StandardFonts } from "pdf-lib";
-import { apiRequest } from "@/lib/api-client";
+import { apiRequest, API_BASE_URL } from "@/lib/api-client";
 
 export type OrderStatus = "Under Process" | "Confirmed" | "Shipped" | "Delivered" | "Cancelled";
 
@@ -40,7 +40,6 @@ export interface Order {
 
 const STORAGE_KEY = "lk-printer-orders";
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || "https://lk-printers-backend-zzox.onrender.com";
 
 export const getOrders = (): Order[] => {
   if (typeof window === "undefined") return [];
